@@ -13,9 +13,13 @@ Sections:
 	.sdata2     type:rodata align:32
 	.sbss2      type:bss align:4
 
+Runtime.PPCEABI.H/global_destructor_chain.c:
+	.text       start:0x801EF068 end:0x801EF0B0
+	.dtors      start:0x80200B20 end:0x80200B24 rename:.dtors$10
+	.sbss       start:0x80386BC0 end:0x80386BC8
+
 Runtime.PPCEABI.H/__init_cpp_exceptions.cpp:
 	.text       start:0x801F02B4 end:0x801F0328
 	.ctors      start:0x80200AE0 end:0x80200AE4 rename:.ctors$10
-	.dtors      start:0x80200B20 end:0x80200B24 rename:.dtors$10
 	.dtors      start:0x80200B24 end:0x80200B28 rename:.dtors$15
 	.sdata      start:0x80385A80 end:0x80385A88
